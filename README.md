@@ -7,12 +7,12 @@ Rehearse a scene out loud. Import your script, choose your role, and cast the ot
 | Platform | Download | Requirements |
 | --- | --- | --- |
 | Mac | [SelfTape 1.2.7 · 72.2 MB](https://github.com/eldiranym/SelfTape/releases/download/v1.2.7/SelfTape-1.2.7-arm64-preview.dmg) | Apple Silicon, macOS 15 or later |
-| Windows | [SelfTape 0.2.5 · 65.7 MB](https://github.com/eldiranym/SelfTape/releases/download/windows-v0.2.5-preview.1/SelfTape-0.2.5-windows-x64-Setup.exe) | Windows 10 build 19041 or later, or Windows 11, x64 |
-| Windows AI Speech test | [SelfTape 0.2.6 · 65.9 MB](https://github.com/eldiranym/SelfTape/releases/download/windows-v0.2.6-preview.1/SelfTape-0.2.6-windows-x64-Setup.exe) | Windows 11 24H2 or later, x64 |
+| Windows AI Speech test | [SelfTape 0.2.6 · 65.9 MB](https://github.com/eldiranym/SelfTape/releases/download/windows-v0.2.6-preview.1/SelfTape-0.2.6-windows-x64-Setup.exe) | Windows 10 build 19041 or later, x64. Windows AI Speech requires Windows 11 24H2 or later. |
+| Windows (previous) | [SelfTape 0.2.5 · 65.7 MB](https://github.com/eldiranym/SelfTape/releases/download/windows-v0.2.5-preview.1/SelfTape-0.2.5-windows-x64-Setup.exe) | Windows 10 build 19041 or later, or Windows 11, x64 |
 
-[Mac release notes and checksums](https://github.com/eldiranym/SelfTape/releases/tag/v1.2.7) · [Windows 0.2.5 release notes and checksums](https://github.com/eldiranym/SelfTape/releases/tag/windows-v0.2.5-preview.1)
+[Mac release notes and checksums](https://github.com/eldiranym/SelfTape/releases/tag/v1.2.7) · [Windows 0.2.6 release notes and checksums](https://github.com/eldiranym/SelfTape/releases/tag/windows-v0.2.6-preview.1)
 
-**Trying [Windows AI Speech in 0.2.6](https://github.com/eldiranym/SelfTape/releases/tag/windows-v0.2.6-preview.1)?** If you have 0.2.5, close SelfTape and run the [15.6 MB update](https://github.com/eldiranym/SelfTape/releases/download/windows-v0.2.6-preview.1/SelfTape-0.2.6-windows-x64-Update.exe). This test build is a manual download. **Check for updates** still offers 0.2.5.
+**Already using SelfTape on Windows?** Choose **Help → Check for updates** to get 0.2.6. With the original 0.2.5 voice, speech and OCR files, you only need the [15.6 MB app update](https://github.com/eldiranym/SelfTape/releases/download/windows-v0.2.6-preview.1/SelfTape-0.2.6-windows-x64-Update.exe).
 
 Each full installer includes all reader voices, **Adaptive Compact** for offline English listening, and OCR for scanned scripts. You can rehearse without an account, a network connection or a separate speech download.
 
@@ -48,7 +48,7 @@ Choose **Windows Desktop** (recommended) or **Adaptive Compact** in Setup. You c
 
 On Mac 1.2.1 or later, choose **Check for Updates** from the app menu. The patch from 1.2.6 is 57.8 MB. SelfTape checks for updates daily by default and asks before downloading. For a manual install, use the DMG above.
 
-On Windows, choose **Help → Check for updates**. A matching 0.2.4 installation needs only the 15.6 MB app update. If your voice, listening or OCR files differ, SelfTape offers the full installer. Your listening preference carries over. For a manual install, use Setup above.
+On Windows, choose **Help → Check for updates**. SelfTape checks your installed voice, speech and OCR files and offers the 15.6 MB app update if they match. If any are missing or have changed, it offers the 65.9 MB full installer. In 0.2.6, a Windows Desktop preference switches to Windows AI Speech. Adaptive Compact stays selected if you chose it and works offline while Windows AI Speech is unavailable.
 
 If you used **SelfTape Lite**, install SelfTape once. On startup it copies missing scripts from your Lite library and leaves the original library in place. Older voice assignments are mapped to Phonon. Expect different voices when the app regenerates the audio. Your reading speed and pauses carry over.
 
