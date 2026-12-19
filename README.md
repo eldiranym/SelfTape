@@ -8,10 +8,13 @@ Rehearse a scene out loud. Import your script, choose your role, and cast the ot
 | --- | --- | --- |
 | Mac | [SelfTape 1.2.7 · 72.2 MB](https://github.com/eldiranym/SelfTape/releases/download/v1.2.7/SelfTape-1.2.7-arm64-preview.dmg) | Apple Silicon, macOS 15 or later |
 | Windows | [SelfTape 0.2.5 · 65.7 MB](https://github.com/eldiranym/SelfTape/releases/download/windows-v0.2.5-preview.1/SelfTape-0.2.5-windows-x64-Setup.exe) | Windows 10 build 19041 or later, or Windows 11, x64 |
+| Windows AI Speech test | [SelfTape 0.2.6 · 65.9 MB](https://github.com/eldiranym/SelfTape/releases/download/windows-v0.2.6-preview.1/SelfTape-0.2.6-windows-x64-Setup.exe) | Windows 11 24H2 or later, x64 |
 
-[Mac release notes and checksums](https://github.com/eldiranym/SelfTape/releases/tag/v1.2.7) · [Windows release notes and checksums](https://github.com/eldiranym/SelfTape/releases/tag/windows-v0.2.5-preview.1)
+[Mac release notes and checksums](https://github.com/eldiranym/SelfTape/releases/tag/v1.2.7) · [Windows 0.2.5 release notes and checksums](https://github.com/eldiranym/SelfTape/releases/tag/windows-v0.2.5-preview.1)
 
-Each platform now has one edition. Both downloads include all reader voices, **Adaptive Compact** for offline English listening, and OCR for scanned scripts. You can rehearse without an account, a network connection or a separate speech download.
+**Trying [Windows AI Speech in 0.2.6](https://github.com/eldiranym/SelfTape/releases/tag/windows-v0.2.6-preview.1)?** If you have 0.2.5, close SelfTape and run the [15.6 MB update](https://github.com/eldiranym/SelfTape/releases/download/windows-v0.2.6-preview.1/SelfTape-0.2.6-windows-x64-Update.exe). This test build is a manual download. **Check for updates** still offers 0.2.5.
+
+Each full installer includes all reader voices, **Adaptive Compact** for offline English listening, and OCR for scanned scripts. You can rehearse without an account, a network connection or a separate speech download.
 
 ### Mac
 
@@ -21,7 +24,13 @@ On first launch, choose **Apple On-Device** (recommended) or **Adaptive Compact*
 
 ### Windows
 
-Run the offline Setup installer. It uses Windows’ built-in .NET Framework 4.8 or 4.8.1. **This preview is not Authenticode-signed.** Windows may display an unknown-publisher warning.
+Run the offline Setup installer. It uses Windows’ built-in .NET Framework 4.8 or 4.8.1. **The Windows installers are not Authenticode-signed.** Windows may display an unknown-publisher warning.
+
+#### 0.2.6 · Windows AI Speech test
+
+Windows AI Speech replaces Windows Desktop in this test build. Open **Settings → Microphone & speech**, select **Windows AI Speech (Experimental)** and choose **Set up Windows AI Speech**. Review the [Microsoft preview terms](https://www.nuget.org/packages/Microsoft.WindowsAppSDK.AI/2.7.1-experimental/License) before confirming. First setup requires administrator approval. Until you complete setup, SelfTape uses Adaptive Compact offline. See the [testing instructions and checksums](https://github.com/eldiranym/SelfTape/releases/tag/windows-v0.2.6-preview.1).
+
+#### 0.2.5 · Windows Desktop
 
 Choose **Windows Desktop** (recommended) or **Adaptive Compact** in Setup. You can change your choice for all scripts at any time between rehearsals. Open **Settings → Microphone & speech → Speech recognition**, even before opening a script. Click **Test microphone**, say a line, then check which listener heard it and what words it recognized. To compare, choose **Use Adaptive Compact** after a Windows test and say the same line again.
 
