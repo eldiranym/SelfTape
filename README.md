@@ -1,64 +1,33 @@
 # SelfTape
 
-Offline script rehearsal for Apple Silicon Macs. Import your sides, choose your role,
-and let Kokoro read the other characters while the app follows your spoken lines.
+Rehearse a scene out loud. Import your script, choose your role, and cast the other characters from 42 English Phonon 31M voices. SelfTape listens for your cues and reads the other parts. Your script, microphone audio and generated voices stay on your device.
 
-## Download
+## Download the preview
 
-[SelfTape 1.2.6 preview release](https://github.com/eldiranym/SelfTape/releases/tag/v1.2.6)
+| Platform | Download | Requirements |
+| --- | --- | --- |
+| Mac | [SelfTape 1.2.7 · 72.2 MB](https://github.com/eldiranym/SelfTape/releases/download/v1.2.7/SelfTape-1.2.7-arm64-preview.dmg) | Apple Silicon, macOS 15 or later |
 
-| Edition | Download | Installed size | Included model |
-| --- | --- | --- | --- |
-| [SelfTape](https://github.com/eldiranym/SelfTape/releases/download/v1.2.6/SelfTape-1.2.6-arm64-preview.dmg) | 344 MB | 407 MB | Full-precision Kokoro |
-| [SelfTape Lite](https://github.com/eldiranym/SelfTape/releases/download/v1.2.6/SelfTape-Lite-1.2.6-arm64-preview.dmg) | 131 MB | 196 MB | 8-bit Kokoro |
+[Mac release notes and checksums](https://github.com/eldiranym/SelfTape/releases/tag/v1.2.7) · [Previous Windows preview](https://github.com/eldiranym/SelfTape/releases/tag/windows-v0.2.3-preview.1)
 
-Both include 28 English voices (20 American and 8 British) and the native in-process
-Kokoro speech engine with a 512 MiB persistent disk cache. Lite reduces download size
-by about 62%; it is not a speed upgrade and quantization can change voice quality.
-Choose SelfTape unless the smaller download and disk footprint are your priority.
+SelfTape 1.2.7 for Mac combines the standard and Lite editions. The download includes all reader voices, **Adaptive Compact** for offline English listening, and OCR for scanned scripts. You can rehearse without an account, a network connection or a separate speech download.
 
-Each edition has its own app identity, script library, and speech cache, and can be
-installed alongside the other. Rehearsal audio and scripts are processed on your Mac,
-with no cloud speech service, account, Python installation, helper process, or
-voice-model download. On-device speech recognition availability is checked before rehearsal.
+### Mac
 
-## Install this preview
+Open the DMG and drag SelfTape into Applications. **This preview uses a local signing certificate and has no Apple notarization or Developer ID signature.** Review [Apple’s guidance](https://support.apple.com/en-us/102445) if macOS blocks the first launch. Tested on macOS 27.2.1.
 
-Requires Apple Silicon (M-series) and targets macOS 15 or newer. Device testing
-was performed on macOS 27.2; earlier supported versions still need device testing.
+On first launch, choose **Apple On-Device** (recommended) or **Adaptive Compact**. Apple’s option requires Speech Recognition permission. If the English model is missing on macOS 26 or later, SelfTape asks before requesting a download. Adaptive Compact needs only microphone permission.
 
-1. Download either DMG, open it, and drag the app into Applications.
-2. Open the app. These previews use a local signing certificate and **are not
-   Apple-notarized or Developer ID-signed**. macOS may block the first launch.
-   Review [Apple's guidance for opening apps](https://support.apple.com/en-us/102445).
-   If you choose to allow this app, the per-app control is in System Settings →
-   Privacy & Security → Open Anyway after the blocked launch.
-3. Import a script or try the sample. Preparing a rehearsal requests microphone
-   and Speech Recognition permissions for that edition.
+## Rehearse
 
-## Features
+1. Open the sample scene or import a PDF, DOCX, Final Draft, Fountain or plain-text script.
+2. Pick your role and assign a voice to each scene partner. Adjust the reading speed and pauses.
+3. Choose **Self Tape** or **Memorize**, check the microphone and prepare the scene. Use **Advanced → Speech recognition** to change listeners.
 
-- PDF import, including scanned pages with on-device OCR and watermark filtering
-- Word DOCX, Final Draft, Fountain and plain-text scripts
-- Character casting from 28 bundled English Kokoro voices with native in-process synthesis
-- Persistent 512 MiB speech cache for instant repeat rehearsals
-- Self Tape and Memorize rehearsal modes
-- Offline speech recognition, transcript display, adjustable reader pace and pauses
-- Studio interface with light/dark appearance and importable themes
+## Updating
 
-## Licenses and checksums
+On Mac 1.2.1 or later, choose **Check for Updates** from the app menu. The patch from 1.2.6 is 57.8 MB. SelfTape checks for updates daily by default and asks before downloading. For a manual install, use the DMG above.
 
-Third-party notices are bundled inside the app and accessible from the app's
-Third-Party Licenses menu. `SHA256SUMS.txt` on the release page covers both DMG
-installers.
+If you used **SelfTape Lite**, install SelfTape once. On startup it copies missing scripts from your Lite library and leaves the original library in place. Older voice assignments are mapped to Phonon. Expect different voices when the app regenerates the audio. Your reading speed and pauses carry over.
 
-## Easy updates
-
-Versions 1.2.1 and newer include automatic daily update checks and **Check for Updates…** in the
-app menu. When an update is available, choose Install Update, then Install and
-Relaunch. You can switch automatic checks off in the same menu. Update downloads
-and feeds are signed, and each edition stays on its own update feed.
-
-**If you installed 1.2.0, download and install 1.2.6 manually once.** Future updates
-can then happen inside the app. Update checks need internet; rehearsal speech
-remains on your Mac. These previews still require initial macOS approval.
+Each release includes SHA-256 checksums. Third-party notices and model credits are bundled with the app. Adaptive Compact was developed using [Basis Global Emotions v1, published by Basis](https://huggingface.co/datasets/basis-ai/basis-global-emotions).
