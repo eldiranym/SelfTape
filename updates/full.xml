@@ -6,19 +6,19 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <link>https://github.com/eldiranym/SelfTape</link>
     <description>Signed application updates</description>
     <item>
-      <title>SelfTape 1.2.7</title>
-      <pubDate>Sat, 19 Dec 2026 08:25:00 +0000</pubDate>
-      <sparkle:version>20261219082313</sparkle:version>
-      <sparkle:shortVersionString>1.2.7</sparkle:shortVersionString>
+      <title>SelfTape 1.2.8</title>
+      <pubDate>Tue, 22 Dec 2026 08:04:53 +0000</pubDate>
+      <sparkle:version>20261222080422</sparkle:version>
+      <sparkle:shortVersionString>1.2.8</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
-      <description>One SelfTape with 42 Phonon 31M English voices and a choice of Apple On-Device or Adaptive Compact. The included recognizer works offline without an extra download. Scripts, pace and pauses carry over. Old voices are remapped and their audio is regenerated locally. This preview uses a local certificate and has not been notarized by Apple.</description>
-      <enclosure url="https://github.com/eldiranym/SelfTape/releases/download/v1.2.7/SelfTape-1.2.7-arm64-preview.dmg" length="72231469" type="application/octet-stream" sparkle:edSignature="ZqhBeCLxMwcBc9i9+3PMfR+Ay4OruPGNip7j7Lo222wBjctq4vS9XVnzmUfP0onmbMcLo95bHNQX7WwxbjcvDA=="></enclosure>
+      <description>Rehearse two characters speaking at once. Set an overlap in the script editor, choose a word or timing cue, and follow both voices side by side in Script and Focus.</description>
+      <enclosure url="https://github.com/eldiranym/SelfTape/releases/download/v1.2.8/SelfTape-1.2.8-arm64-preview.dmg" length="72464013" type="application/octet-stream" sparkle:edSignature="bWgErrGRv0vgofgX5DWt983g52h0H4JepQKaLli7yCMjSgJr92MYaU21HpudmSSL/JpegANNZ03If2EmWl6XDA=="></enclosure>
       <sparkle:deltas>
-        <enclosure url="https://github.com/eldiranym/SelfTape/releases/download/v1.2.7/SelfTape-1.2.7-arm64-preview-from-20261126014329.delta" sparkle:deltaFrom="20261126014329" length="57800306" type="application/octet-stream" sparkle:edSignature="FgpHsp7nFCwg620RnK6QVUdi1klrUz1/hO5BTxOEkzTck+SfbJkVKM8EJM/RQekoK7l/Sa4EwGwWvQlbSijECQ=="></enclosure>
+        <enclosure url="https://github.com/eldiranym/SelfTape/releases/download/v1.2.8/SelfTape-1.2.8-arm64-preview-from-20261219082313.delta" sparkle:deltaFrom="20261219082313" length="919958" type="application/octet-stream" sparkle:edSignature="z0MFC9ivMz5u6VzaXkSgyBKtf+CgxdWH5wUwx6w52PpPxitHwgWrF6tW0WPM1MaMKNfMSmq82MPM5mlk7ab2Bw=="></enclosure>
       </sparkle:deltas>
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: FIQ+h81BZbJFWTY5uwATNPAm44qRPpsUW9dI7ZP+Ec18zvTz6UmrqSA4jS1K8v34Kqkqj9mFsFlWCYwPjnGDCw==
-length: 1938
+edSignature: wNZXaKros/HmQsYHyFQQptUGMUE2MJHO457JesW6K4svKIti7jdenr7wH+jAodBs9iEHv1ujqwsxSmqxz5uQBg==
+length: 1760
 -->
