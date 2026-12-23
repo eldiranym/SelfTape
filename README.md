@@ -7,11 +7,11 @@ Rehearse a scene out loud. Import your script, choose your role, and cast the ot
 | Platform | Download | Requirements |
 | --- | --- | --- |
 | Mac | [SelfTape 1.2.9 · 83.1 MB](https://github.com/eldiranym/SelfTape/releases/download/v1.2.9/SelfTape-1.2.9-arm64-preview.dmg) | Apple Silicon, macOS 15 or later |
-| Windows | [SelfTape 0.2.9 · 77.8 MB](https://github.com/eldiranym/SelfTape/releases/download/windows-v0.2.9-preview.1/SelfTape-0.2.9-windows-x64-Setup.exe) | Windows 10 build 19041 or later, x64. Includes SelfTape VoxNexus 480 ms. |
+| Windows | [SelfTape 0.2.10 · 79.7 MB](https://github.com/eldiranym/SelfTape/releases/download/windows-v0.2.10-preview.1/SelfTape-0.2.10-windows-x64-Setup.exe) | Windows 10 build 19041 or later, x64. Includes SelfTape VoxNexus 480 ms. |
 
-[Mac release notes and checksums](https://github.com/eldiranym/SelfTape/releases/tag/v1.2.9) · [Windows 0.2.9 release notes and checksums](https://github.com/eldiranym/SelfTape/releases/tag/windows-v0.2.9-preview.1)
+[Mac release notes and checksums](https://github.com/eldiranym/SelfTape/releases/tag/v1.2.9) · [Windows 0.2.10 release notes and checksums](https://github.com/eldiranym/SelfTape/releases/tag/windows-v0.2.10-preview.1)
 
-**Already using SelfTape on Windows?** Choose **Help → Check for updates**. Compatible 0.2.5 through 0.2.8 installations get a [25.8 MB patch](https://github.com/eldiranym/SelfTape/releases/download/windows-v0.2.9-preview.1/SelfTape-0.2.9-windows-x64-Patch.exe) that replaces Adaptive Compact with VoxNexus. No action is needed on 0.2.9.
+**Already using SelfTape on Windows?** Choose **Help → Check for updates**. On a compatible 0.2.9 installation, the [8.45 MB patch](https://github.com/eldiranym/SelfTape/releases/download/windows-v0.2.10-preview.1/SelfTape-0.2.10-windows-x64-Patch.exe) adds support for smaller binary updates and keeps the existing speech model, voices and OCR data.
 
 Each full installer includes all reader voices, an offline English listener and OCR for scanned scripts. You can rehearse without an account, a network connection or a separate speech download.
 
@@ -29,9 +29,9 @@ Run the offline Setup installer. It uses Windows’ built-in .NET Framework 4.8 
 
 **SelfTape VoxNexus 480 ms** is the default for new installations. Upgrading from Adaptive Compact selects VoxNexus automatically. If you chose Windows AI Speech, that choice stays in place. To try the offline model, open **Settings → Microphone & speech**, select **SelfTape VoxNexus 480 ms** and click **Test microphone**. Say a line to see what SelfTape heard.
 
-The 0.2.8 upgrade and recorded speech tests passed under emulation. Installation, launch and live microphone input still need testing on Windows hardware.
+The upgrade from 0.2.9 to 0.2.10 and recorded speech tests passed under emulation. Installation, launch and live microphone input still need testing on Windows hardware.
 
-**Windows AI Speech (Experimental)** remains optional for testing on compatible Windows 11 24H2 or later devices. To try it, select it in **Settings → Microphone & speech** and choose **Set up Windows AI Speech** if prompted. Review the [Microsoft preview terms](https://www.nuget.org/packages/Microsoft.WindowsAppSDK.Runtime/2.2.2-experimental9/License) before confirming. First registration requires administrator approval. Switching listeners never starts a download. See the [Windows release notes](https://github.com/eldiranym/SelfTape/releases/tag/windows-v0.2.9-preview.1) for known issues.
+**Windows AI Speech (Experimental)** remains optional for testing on compatible Windows 11 24H2 or later devices. To try it, select it in **Settings → Microphone & speech** and choose **Set up Windows AI Speech** if prompted. Review the [Microsoft preview terms](https://www.nuget.org/packages/Microsoft.WindowsAppSDK.Runtime/2.2.2-experimental9/License) before confirming. First registration requires administrator approval. Switching listeners never starts a download. See the [Windows release notes](https://github.com/eldiranym/SelfTape/releases/tag/windows-v0.2.10-preview.1) for known issues.
 
 ## Rehearse
 
@@ -47,7 +47,7 @@ Test short cues with your microphone before a take. On both platforms, you can c
 
 On Mac 1.2.1 or later, choose **Check for Updates** from the app menu. The patch from 1.2.8 is 19.7 MB. SelfTape checks for updates daily by default and asks before downloading. For a manual install, use the DMG above.
 
-On Windows, choose **Help → Check for updates**. If installed data is missing or incompatible, use the 77.8 MB full installer. The 17.6 MB app-only download on the release page requires the 0.2.9 model data and cannot upgrade Adaptive Compact.
+On Windows, choose **Help → Check for updates**. Starting with 0.2.10, SelfTape can download just the changed parts of files for future compatible releases. If your files are missing or incompatible, use the 79.7 MB full installer. The 19.5 MB app-only download requires matching 0.2.9 model data.
 
 If you used **SelfTape Lite**, install SelfTape once. On startup it copies missing scripts from your Lite library and leaves the original library in place. Older voice assignments are mapped to Phonon. Expect different voices when the app regenerates the audio. Your reading speed and pauses carry over.
 
