@@ -6,20 +6,22 @@ Rehearse a scene out loud. Import your script, choose your role, and cast the ot
 
 | Platform | Download | Requirements |
 | --- | --- | --- |
-| Mac | [SelfTape 1.2.8 · 72.5 MB](https://github.com/eldiranym/SelfTape/releases/download/v1.2.8/SelfTape-1.2.8-arm64-preview.dmg) | Apple Silicon, macOS 15 or later |
+| Mac | [SelfTape 1.2.9 · 83.1 MB](https://github.com/eldiranym/SelfTape/releases/download/v1.2.9/SelfTape-1.2.9-arm64-preview.dmg) | Apple Silicon, macOS 15 or later |
 | Windows | [SelfTape 0.2.8 · 65.9 MB](https://github.com/eldiranym/SelfTape/releases/download/windows-v0.2.8-preview.1/SelfTape-0.2.8-windows-x64-Setup.exe) | Windows 10 build 19041 or later, x64. Includes Adaptive Compact. |
 
-[Mac release notes and checksums](https://github.com/eldiranym/SelfTape/releases/tag/v1.2.8) · [Windows 0.2.8 release notes and checksums](https://github.com/eldiranym/SelfTape/releases/tag/windows-v0.2.8-preview.1)
+[Mac release notes and checksums](https://github.com/eldiranym/SelfTape/releases/tag/v1.2.9) · [Windows 0.2.8 release notes and checksums](https://github.com/eldiranym/SelfTape/releases/tag/windows-v0.2.8-preview.1)
 
 **Already using SelfTape on Windows?** Choose **Help → Check for updates**. With matching voice, speech and OCR data from 0.2.5 through 0.2.7, you can also install the [app update · 15.7 MB](https://github.com/eldiranym/SelfTape/releases/download/windows-v0.2.8-preview.1/SelfTape-0.2.8-windows-x64-Update.exe).
 
-Each full installer includes all reader voices, **Adaptive Compact** for offline English listening, and OCR for scanned scripts. You can rehearse without an account, a network connection or a separate speech download.
+Each full installer includes all reader voices, an offline English listener and OCR for scanned scripts. You can rehearse without an account, a network connection or a separate speech download.
 
 ### Mac
 
-Open the DMG and drag SelfTape into Applications. **This preview uses a local signing certificate and has no Apple notarization or Developer ID signature.** Review [Apple’s guidance](https://support.apple.com/en-us/102445) if macOS blocks the first launch. Tested on macOS 27.2.1.
+Open the DMG and drag SelfTape into Applications. **This preview uses a local signing certificate and has no Apple notarization or Developer ID signature.** Review [Apple’s guidance](https://support.apple.com/en-us/102445) if macOS blocks the first launch. Tested on macOS 27.3.1.
 
-On first launch, choose **Apple On-Device** (recommended) or **Adaptive Compact**. Apple’s option requires Speech Recognition permission. If the English model is missing on macOS 26 or later, SelfTape asks before requesting a download. Adaptive Compact needs only microphone permission.
+On first launch, choose **Apple On-Device** (recommended) or **SelfTape VoxNexus 480 ms**. Apple’s option requires Speech Recognition permission. If the English model is missing on macOS 26 or later, SelfTape asks before requesting a download. VoxNexus needs only microphone permission. Upgrading from Adaptive Compact selects VoxNexus automatically.
+
+Click the microphone in the header or press **⌘,** to change listeners. During a take, SelfTape pauses on your current line. Choose **Done**, wait for the microphone to reconnect, then press **Resume**.
 
 ### Windows
 
@@ -39,14 +41,16 @@ Run the offline Setup installer. It uses Windows’ built-in .NET Framework 4.8 
 
 For overlapping dialogue, open the script editor and set **Overlap previous line** on the second speaker. Choose a word in the first line or a timing preset. **Script** and **Focus** show both lines side by side in Self Tape. Memorize stays sequential.
 
-**Adaptive Compact can misspell very short lines.** During testing, the same recording of “Hello” sometimes came back as “hallao” on Windows. Test short cues with your microphone before a take.
+**On Windows 0.2.8, Adaptive Compact can misspell very short lines.** During testing, the same recording of “Hello” sometimes came back as “hallao” on Windows. Test short cues with your microphone before a take.
 
 ## Updating
 
-On Mac 1.2.1 or later, choose **Check for Updates** from the app menu. The patch from 1.2.7 is 0.9 MB. SelfTape checks for updates daily by default and asks before downloading. For a manual install, use the DMG above.
+On Mac 1.2.1 or later, choose **Check for Updates** from the app menu. The patch from 1.2.8 is 19.7 MB. SelfTape checks for updates daily by default and asks before downloading. For a manual install, use the DMG above.
 
 On Windows, choose **Help → Check for updates**. SelfTape checks the installed voice, speech and OCR data. If they match, it offers the 15.7 MB app update. Missing or changed files require the 65.9 MB full installer.
 
 If you used **SelfTape Lite**, install SelfTape once. On startup it copies missing scripts from your Lite library and leaves the original library in place. Older voice assignments are mapped to Phonon. Expect different voices when the app regenerates the audio. Your reading speed and pauses carry over.
 
-Each release includes SHA-256 checksums. Third-party notices and model credits are bundled with the app. Adaptive Compact was developed using [Basis Global Emotions v1, published by Basis](https://huggingface.co/datasets/basis-ai/basis-global-emotions).
+Each release includes SHA-256 checksums. Third-party notices and model credits are bundled with the app. Windows 0.2.8 uses Adaptive Compact, developed using [Basis Global Emotions v1, published by Basis](https://huggingface.co/datasets/basis-ai/basis-global-emotions).
+
+**Powered by VoxNexus.** The Mac app includes the modified SelfTape-VoxNexus-480ms model. Commercial integrators and redistributors should review the [ASR license](https://huggingface.co/voxnexusai/VoxNexus-ASR-en-24M-v1/blob/4e25a9508c73841d9cf364dc3e807095a3cc2410/LICENSE) and [register before distribution](https://www.voxnexus.ai/community-license/register).

@@ -6,19 +6,19 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <link>https://github.com/eldiranym/SelfTape</link>
     <description>Signed application updates</description>
     <item>
-      <title>SelfTape 1.2.8</title>
-      <pubDate>Tue, 22 Dec 2026 08:04:53 +0000</pubDate>
-      <sparkle:version>20261222080422</sparkle:version>
-      <sparkle:shortVersionString>1.2.8</sparkle:shortVersionString>
+      <title>SelfTape 1.2.9</title>
+      <pubDate>Wed, 23 Dec 2026 21:20:37 +0000</pubDate>
+      <sparkle:version>20261223211934</sparkle:version>
+      <sparkle:shortVersionString>1.2.9</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
-      <description>Rehearse two characters speaking at once. Set an overlap in the script editor, choose a word or timing cue, and follow both voices side by side in Script and Focus.</description>
-      <enclosure url="https://github.com/eldiranym/SelfTape/releases/download/v1.2.8/SelfTape-1.2.8-arm64-preview.dmg" length="72464013" type="application/octet-stream" sparkle:edSignature="bWgErrGRv0vgofgX5DWt983g52h0H4JepQKaLli7yCMjSgJr92MYaU21HpudmSSL/JpegANNZ03If2EmWl6XDA=="></enclosure>
+      <description>SelfTape VoxNexus 480 ms replaces Adaptive Compact for offline English cues. Use the microphone button during rehearsal to switch listeners and resume on the same line. This update also improves multichannel microphone input and detection of installed Apple speech models.</description>
+      <enclosure url="https://github.com/eldiranym/SelfTape/releases/download/v1.2.9/SelfTape-1.2.9-arm64-preview.dmg" length="83083213" type="application/octet-stream" sparkle:edSignature="8OnLHgHi7GD4SNWi+PMnBClbzw8GlK1I4v0WF0Zmcx/3mu/5FwEPgCE8IYhqQoLzlfZXnJ7Y6VCD2+4z2m5gBA=="></enclosure>
       <sparkle:deltas>
-        <enclosure url="https://github.com/eldiranym/SelfTape/releases/download/v1.2.8/SelfTape-1.2.8-arm64-preview-from-20261219082313.delta" sparkle:deltaFrom="20261219082313" length="919958" type="application/octet-stream" sparkle:edSignature="z0MFC9ivMz5u6VzaXkSgyBKtf+CgxdWH5wUwx6w52PpPxitHwgWrF6tW0WPM1MaMKNfMSmq82MPM5mlk7ab2Bw=="></enclosure>
+        <enclosure url="https://github.com/eldiranym/SelfTape/releases/download/v1.2.9/SelfTape-1.2.9-arm64-preview-from-20261222080422.delta" sparkle:deltaFrom="20261222080422" length="19666670" type="application/octet-stream" sparkle:edSignature="dhhRYbt37qyyhcncYXg9q7SSbzOXU0NC46/hiJKRITu3FumRGo6H/zMZ3fK5WHIgEqqGPy40kXum5Bipw/7rAw=="></enclosure>
       </sparkle:deltas>
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: wNZXaKros/HmQsYHyFQQptUGMUE2MJHO457JesW6K4svKIti7jdenr7wH+jAodBs9iEHv1ujqwsxSmqxz5uQBg==
-length: 1760
+edSignature: JxrwbXi8TFacQm+prQmSkRDbrJK0x7EbQ4ow9Q3yJTaK5DqrXQoeB/ZSolYJ0RtssgVdCoJ/Gk9+6ncP9iFEDQ==
+length: 1870
 -->
